@@ -12,6 +12,14 @@ A closed-loop music generation optimization framework using Suno MCP, automated 
 - Official Suno MCP: https://api.suno.com/mcp — authenticated connector and paid standard generation verified; raw MCP schema export and autonomous execution not verified.
 - 本プロジェクトは独立した研究開発であり、Suno公式製品・提携事業ではありません。
 
+## Suno生成後の制作例 / From Suno stems to Hatsune Miku V6
+
+「君がうつってる」ではSunoの分離伴奏を残し、主旋律を採譜して初音ミク V6で歌い直しました。生成条件の比較実験とは別の制作事例です。
+
+Follow the separated vocal through transcription, VOCALOID7 resynthesis and mixing. The report explains the evidence for GPT-6.3 Astra and Codex.
+
+[技術レポート](https://github.com/Gacky-Lab/Gacky-Lab/blob/main/docs/music-videos/suno-miku/README.md) · [English report](https://github.com/Gacky-Lab/Gacky-Lab/blob/main/docs/music-videos/suno-miku/REPORT.en.md) · [3D MV](https://youtu.be/h4TrPnIPL4k)
+
 ## System overview / システム構想
 
 ![生成AI音楽の閉ループ生成制御・要求適合性検証・条件最適化の構想図（要件定義段階、実機未検証）](images/overview-16x9.svg)
